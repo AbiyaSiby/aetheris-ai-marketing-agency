@@ -4,16 +4,19 @@ A front-end web app that simulates an AI marketing agency. The boss manages 8 AI
 
 > **Demo project.** Items marked **DEMO DATA** are sample data. The app never sends emails and never takes payments.
 
-## Links
+## Submission links
 
-| What | Link |
-|---|---|
-| 🚀 Live site (new version) | https://aetheris-ai-marketing-agency.onrender.com |
-| 🕘 Original site (old version) | https://ai-marketing-agency-1.onrender.com |
-| 💻 GitHub repository | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency |
-| 🌿 Feature branch | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency/tree/feature/roles-chat-clients-tasks |
-| 🔀 Pull request #1 | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency/pull/1 |
-| ✅ Test checklist | [TESTING.md](TESTING.md) |
+| Item | Link | Status |
+|---|---|---|
+| Live site (new version) | [aetheris-ai-marketing-agency.onrender.com](https://aetheris-ai-marketing-agency.onrender.com) | Live |
+| Boss dashboard (agency team) | [Log in as `boss` / `Boss-2026`](https://aetheris-ai-marketing-agency.onrender.com) | Live |
+| Client dashboard (Baltic Brew Coffee Co.) | [Log in as `client` / `Client-2026`](https://aetheris-ai-marketing-agency.onrender.com) | Live |
+| Original site (old version) | [ai-marketing-agency-1.onrender.com](https://ai-marketing-agency-1.onrender.com) | Live |
+| Source code | [AbiyaSiby/aetheris-ai-marketing-agency](https://github.com/AbiyaSiby/aetheris-ai-marketing-agency) | Public |
+| Feature pull request | [PR #1: roles, chat, clients, tasks](https://github.com/AbiyaSiby/aetheris-ai-marketing-agency/pull/1) | Merged |
+| Render deploy config | [`render.yaml`](render.yaml) | Done |
+| Live-site test checklist | [`TESTING.md`](TESTING.md) | Done |
+| Screen recording | *link to be added* | Pending |
 
 ## How it is built
 
