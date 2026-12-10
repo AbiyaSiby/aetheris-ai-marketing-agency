@@ -4,6 +4,17 @@ A front-end web app that simulates an AI marketing agency. The boss manages 8 AI
 
 > **Demo project.** Items marked **DEMO DATA** are sample data. The app never sends emails and never takes payments.
 
+## Links
+
+| What | Link |
+|---|---|
+| 🚀 Live site (new version) | https://aetheris-ai-marketing-agency.onrender.com |
+| 🕘 Original site (old version) | https://ai-marketing-agency-1.onrender.com |
+| 💻 GitHub repository | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency |
+| 🌿 Feature branch | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency/tree/feature/roles-chat-clients-tasks |
+| 🔀 Pull request #1 | https://github.com/AbiyaSiby/aetheris-ai-marketing-agency/pull/1 |
+| ✅ Test checklist | [TESTING.md](TESTING.md) |
+
 ## How it is built
 
 | Part | What it uses |
